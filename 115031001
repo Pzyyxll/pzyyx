@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>魏依閒｜個人履歷</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #555555;
+      --line: #111111;
+      --soft: #f5f5f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "Noto Sans TC", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+    }
+    .resume {
+      max-width: 760px;
+      margin: 0 auto;
+      border-top: 4px solid var(--line);
+      padding-top: 28px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 18px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+    }
+    .meta {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    section {
+      margin-bottom: 28px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #d4d4d4;
+    }
+    .item {
+      margin-bottom: 16px;
+    }
+    .item-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .item-sub {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+    p {
+      margin: 0;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+    .skills li {
+      border: 1px solid var(--line);
+      background: var(--soft);
+      padding: 6px 14px;
+      font-size: 0.95rem;
+    }
+    @media print {
+      body { padding: 0; }
+      .resume { border-top-width: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header>
+      <div>
+        <h1>魏依閒</h1>
+        <div class="meta">學號：115031001</div>
+      </div>
+      <div class="meta">亞洲大學 經營管理系 二年級</div>
+    </header>
+
+    <section>
+      <h2>經歷</h2>
+      <div class="item">
+        <div class="item-title">家裡從商實務</div>
+        <div class="item-sub">年資：2 年</div>
+        <p>參與家族商業營運與日常行政協調，累積實務溝通、現場應變與責任承擔經驗。</p>
+      </div>
+      <div class="item">
+        <div class="item-title">電競賽事參與</div>
+        <div class="item-sub">多次晉級決賽</div>
+        <p>於高壓對戰節奏下維持判斷力與執行穩定度，多次進入決賽階段。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>核心技能</h2>
+      <ul class="skills">
+        <li>團隊分工指揮</li>
+        <li>學習能力強</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
